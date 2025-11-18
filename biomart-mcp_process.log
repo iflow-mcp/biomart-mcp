@@ -1,0 +1,6 @@
+[2025-11-18 12:00] [✅] 获取项目信息: 项目名称=biomart-mcp, GitHub URL=https://github.com/iflow-mcp/biomart-mcp
+[2025-11-18 12:00] [✅] 阅读代码: Python项目，使用FastMCP框架，主文件biomart-mcp.py，提供9个工具用于查询Biomart生物数据库
+[2025-11-18 12:01] [✅] 修改配置文件: 已将name改为iflow-mcp_biomart-mcp，添加project.scripts入口
+[2025-11-18 12:01] [✅] 构建项目: 构建成功，生成iflow_mcp_biomart_mcp-0.1.0.whl
+[2025-11-18 12:02] [✅] 本地测试: FastMCP测试成功，发现8个工具
+[2025-11-18 12:02] [进行中] 创建并推送分支: 添加.gitignore并推送到iflow分支

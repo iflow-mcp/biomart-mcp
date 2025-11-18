@@ -355,5 +355,9 @@ def batch_translate(mart: str, dataset: str, from_attr: str, to_attr: str, targe
     }
 
 
-if __name__ == "__main__":
+def main():
+    """Entry point for the package."""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
